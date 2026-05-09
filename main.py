@@ -626,10 +626,10 @@ if __name__ == "__main__":
         if success:
             stats["success"] += 1
             stats["total_views"] += 1
-            cooldown = random.uniform(5, 10)
+            cooldown = random.uniform(1, 5)
         else:
             stats["fail"] += 1
-            cooldown = random.uniform(5, 10)
+            cooldown = random.uniform(1, 5)
 
         print(f"\n  Stats → ok: {stats['success']}  "
               f"fail: {stats['fail']}  "
